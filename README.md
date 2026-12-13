@@ -56,7 +56,7 @@ Unlike coordinate-only tools, HellBot performs real pathfinding through the worl
 Clone the repository and install the required dependencies.
 
 ```bash
-git clone https://github.com/pragyaangaur/HellBot.git
+git clone https://github.com/pragyaangaur/hellbot.git
 cd HellBot
 npm install
 ```
